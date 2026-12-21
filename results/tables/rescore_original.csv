@@ -1,0 +1,3 @@
+run,n_scored,orig_judge_acc_all,n_num,orig_judge_acc_num,official_rule_acc_num
+reported run,746,0.38337801608579086,700,0.37857142857142856,0.6
+complete run,1048,0.3606870229007634,977,0.3541453428863869,0.5701125895598772
