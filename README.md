@@ -34,6 +34,9 @@ python analysis/tolerance.py             # MatSciBench tolerance sweep
 python analysis/rescore_original.py      # archived o4-mini outputs under the official rule judge
 ```
 
+`download_data.py` also fetches the archived o4-mini outputs of our original reproduction from the original
+study's public repository (ShivamSuri05/LLM-benchmark-evaluation, pinned commit); o4-mini is no longer served.
+
 ## Re-running the experiments
 
 ```bash
